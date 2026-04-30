@@ -1,6 +1,6 @@
-# Tourist Project - Syria & Paris 🌍
+# Tourist Projec 🌍
 
-A web-based project developed using PHP, SQL, and CSS. This project serves as a digital platform to explore beautiful travel destinations like Syria and Paris.
+A web-based project developed using PHP, SQL, and CSS. This project serves as a digital platform to explore beautiful travel destinations like Syria,Paris and more...
 
 ## ✨ Features
 - User Authentication: Secure Login and Sign-up system.
